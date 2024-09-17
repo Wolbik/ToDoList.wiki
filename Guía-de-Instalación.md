@@ -25,4 +25,4 @@ Para instalar y ejecutar el proyecto ToDoList, sigue estos pasos:
    pip install pytest
    pytest
 
-Para más detalles, revisa el **Manual del Usuario**: [Manual del Usuario](Manual-del-Usuario)
+Para más detalles, revisa el [Manual del Usuario](Manual-del-Usuario)
