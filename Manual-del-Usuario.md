@@ -13,12 +13,10 @@
 
 **Ejemplo**:
   ```bash
-  Copy code
   python main.py add "Comprar leche"
 
 - list: Listar todas las tareas.
   ```bash
-  Copy code
   python main.py list
 
 - update: Actualizar una tarea existente.
