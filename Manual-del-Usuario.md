@@ -4,4 +4,5 @@
 **Iniciar la aplicación**:
 Ejecuta el siguiente comando para iniciar la aplicación:
   
-   ```bash   python main.py
+   ```bash   
+   python main.py
