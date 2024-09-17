@@ -5,4 +5,4 @@
 Ejecuta el siguiente comando para iniciar la aplicación:
   
    ```bash   
-   python main.py
+    python main.py
