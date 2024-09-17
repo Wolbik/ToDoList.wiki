@@ -1,0 +1,6 @@
+Rosanna Bautista - 1105980 | GitHub: [rosannabautista](https://github.com/rosannabautista)
+Jean Azar - 1104992 | GitHub: [Jcazt21](https://github.com/Jcazt21)
+Samir Moammer - 1106232 | GitHub: [SamirMoammer](https://github.com/SamirMoammer)
+Mercedes Pérez - 1054334 | GitHub: [Mercedesperezy](https://github.com/Mercedesperezy)
+Rolbik Urbáez - 1105721 | GitHub: [Wolbik](https://github.com/Wolbik)
+Francisco Paulino - 1106084 | GitHub: [Crosslands](https://github.com/Crosslands)
