@@ -18,4 +18,4 @@
 **¿Dónde se almacenan los datos de las tareas?**
 - Los datos se almacenan en un archivo JSON local.
 
-Para más ayuda, revisa la Guía de Instalación o contacta a los [Contribuidores]
+Para más ayuda, revisa la Guía de Instalación o contacta a los [Contribuidores](Contribuidores)
