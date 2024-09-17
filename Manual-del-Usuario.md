@@ -9,7 +9,6 @@
 
 - add: Añadir una nueva tarea.
   ```bash
-  Copy code
   python main.py add "Descripción de la tarea"
 
 **Ejemplo**:
