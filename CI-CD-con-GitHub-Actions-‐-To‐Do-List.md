@@ -1,0 +1,1 @@
+Este documento describe el proceso de Integración Continua (CI) y Despliegue Continuo (CD) implementado en el proyecto To-Do List utilizando GitHub Actions. El objetivo es asegurar que todas las pruebas sean ejecutadas automáticamente cada vez que se realice un pull request hacia la rama QA y manejar correctamente los fallos antes de fusionar cambios al código principal.
