@@ -52,6 +52,7 @@ jobs:
       run: |
         pytest
       continue-on-error: false
+```
 
 ## Explicación de los pasos:
 
